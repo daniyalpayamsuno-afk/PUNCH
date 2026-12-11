@@ -1,0 +1,9 @@
+{
+  "felt": "#aa492d",
+  "metal": "#a6a9aa",
+  "arc": "#ffebc9",
+  "display": "#211d1c",
+  "trace": "#ffe8d0",
+  "lighting": "fixed machined highlights, independent rotating pointer",
+  "fonts": "platform sans, bold functional labels"
+}

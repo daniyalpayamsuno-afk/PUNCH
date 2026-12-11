@@ -1,0 +1,15 @@
+{
+  "root": "UserPresets",
+  "version": 1,
+  "child": "Preset",
+  "attributes": [
+    "name",
+    "value"
+  ],
+  "valueRange": [
+    -100,
+    100
+  ],
+  "factoryCount": 50,
+  "session": "JUCE AudioProcessorValueTreeState XML"
+}

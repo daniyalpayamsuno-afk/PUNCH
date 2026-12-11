@@ -1,0 +1,8 @@
+{
+  "source": "Linked mono/stereo absolute input and output peaks over matched 1 ms buckets",
+  "history": 128,
+  "refreshHz": 30,
+  "transport": "single producer/consumer FIFO",
+  "amplitudeScale": "shared maximum with 0.03 floor",
+  "idle": "zero with silent buffers"
+}

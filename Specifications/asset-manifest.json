@@ -1,0 +1,30 @@
+[
+  {
+    "path": "Assets/cap@3x.png",
+    "width": 672,
+    "height": 672,
+    "sha256": "4077DAA318048FCF5D1A004E92AC1BD6848DC2912BB431742238F36B6E9B51AF",
+    "source": "Tools/Artwork.ps1"
+  },
+  {
+    "path": "Assets/cap@5x.png",
+    "width": 1120,
+    "height": 1120,
+    "sha256": "CD051B76E9AA8357B0506916D650F8D264C16234062B03D685DBDC9C6CEEF65B",
+    "source": "Tools/Artwork.ps1"
+  },
+  {
+    "path": "Assets/panel@3x.png",
+    "width": 2304,
+    "height": 1440,
+    "sha256": "93754A6E1D3E7C0D70837CCD1F96B350F4FF358B40C58EB17C08526BDF6B772F",
+    "source": "Tools/Artwork.ps1"
+  },
+  {
+    "path": "Assets/panel@5x.png",
+    "width": 3840,
+    "height": 2400,
+    "sha256": "0A19096D8BA1C1050E4ABA000BF312EF0EC85A5CB1DC4912FCE2606E8B2FF5A5",
+    "source": "Tools/Artwork.ps1"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "punch": {
+    "min": -100,
+    "max": 100,
+    "default": 0,
+    "unit": "%",
+    "normalized": "(value+100)/200",
+    "angle": "1.35*value",
+    "smoothingMs": 15
+  },
+  "bypass": {
+    "default": false,
+    "hostVisible": true
+  }
+}
